@@ -1,3 +1,16 @@
 # Tiacxy wiki
 
 This wiki is for general research notes and draft guides. The intention is for the actual build guide etc to be documented on a separate [book](https://github.com/ismangil/gitbook-build-3d-printer).
+
+## Goal
+A reliable 3D printer accurate enough to print 3D printer parts.
+
+## Heritage
+
+Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) design.
+
+## Remixed bits
+
+- 24V supply
+- RUMBA controller board
+- Increased height due to 300mm integrated lead screw on Z motor
