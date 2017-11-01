@@ -14,4 +14,4 @@ Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) desi
 - [24V supply](https://github.com/ismangil/tiacxy-3dprinter/wiki/24V-DC-system)
 - RUMBA controller board
 - Increased height due to 300mm integrated lead screw on Z motor
-- X axis rods 8mm steel rods with LM8LUU bearings, same as Y axis
+- X axis rods are 8mm steel rods with LM8LUU bearings, same as Y axis
