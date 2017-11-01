@@ -11,6 +11,6 @@ Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) desi
 
 ## Remixed bits
 
-- 24V supply
+- [24V supply](https://github.com/ismangil/tiacxy-3dprinter/wiki/24V-DC-system)
 - RUMBA controller board
 - Increased height due to 300mm integrated lead screw on Z motor
