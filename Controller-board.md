@@ -13,3 +13,7 @@ It will be easy to swap out the controller board with a 32-bit board in the futu
  * MKS
    * MKS 1.4
    * MKS 1.5
+
+## Reference
+
+https://github.com/superjamie/lazyweb/wiki/3D-Printing-Control-Boards-and-Firmware
