@@ -11,7 +11,7 @@ Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) and 
 
 ## Remixed bits
 
-- Downmix of HC300 to 200x200mm bed
+- Use some parts from HC300
 - [24V supply](https://github.com/ismangil/tiacxy-3dprinter/wiki/24V-DC-system)
 - [Controller board](https://github.com/ismangil/tiacxy-3dprinter/wiki/Controller-board) capable of 24V
 - Increased height for electronics storage at bottom & filament spool/extruder on top
