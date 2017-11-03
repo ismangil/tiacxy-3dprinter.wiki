@@ -7,7 +7,7 @@ A reliable 3D printer accurate enough to print 3D printer parts.
 
 ## Heritage
 
-Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) design.
+Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) and [Hypercube 300](https://www.thingiverse.com/thing:2517628) design.
 
 ## Remixed bits
 
