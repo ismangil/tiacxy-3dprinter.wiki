@@ -4,7 +4,11 @@ This site is for general research notes and draft guides. The intention is for t
 
 ## Goal
 A reliable 3D printer accurate enough to print 3D printer parts.
+## Non-goal
 
+* Cheap
+* Blazing fast
+* Large build space
 ## Heritage
 
 Tiacxy is a remix of [Hypercube](https://www.thingiverse.com/thing:1752766) and [Hypercube 300](https://www.thingiverse.com/thing:2517628) design.
